@@ -1,0 +1,10 @@
+@EndUserText.label: '14 - Service Definition da ZCCADCOISA'
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZTCADCOISA'
+  }
+}
+define service ZUI_CADCOISA_O4
+  provider contracts odata_v4_ui {
+  expose ZCCADCOISA as CADCOISA;
+}

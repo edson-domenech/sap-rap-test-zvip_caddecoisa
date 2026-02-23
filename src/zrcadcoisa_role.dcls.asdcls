@@ -1,0 +1,6 @@
+@EndUserText.label: '3 - Controle de Acesso para ZRCADCOISA'
+@MappingRole: true
+define role ZRCADCOISA_ROLE {
+    grant select on ZRCADCOISA
+    where true;                        
+}

@@ -1,0 +1,7 @@
+@EndUserText.label: '10 - Controle de Acesso para ZCCADCOISA'
+@MappingRole: true
+define role ZCCADCOISA_ROLE {
+    grant select on ZCCADCOISA
+    where inheriting conditions from entity ZRCADCOISA REPLACING { ROOT WITH _BaseEntity };
+                       
+}

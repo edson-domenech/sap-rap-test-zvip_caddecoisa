@@ -1,0 +1,56 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Descricaocurta'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Id'
+annotate entity ZCCADCOISA with
+{
+  @EndUserText.label: 'Id'
+  @UI.facet: [ {
+    label: 'Cadastro de coisa',
+    id: 'GeneralInfo',
+    purpose: #STANDARD,
+    position: 10 ,
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ { position: 10  } ]
+  @UI.lineItem: [ { position: 10 } ]
+  Id;
+  
+  @EndUserText.label: 'Descrição curta'
+  @UI.identification: [ { position: 20 } ]
+  @UI.lineItem: [ { position: 20 } ]
+  @UI.selectionField: [ { position: 20 } ]  
+  Descricaocurta;
+  
+  @EndUserText.label: 'Descrição longa'
+  @UI.identification: [ { position: 30 } ]
+  @UI.lineItem: [ { position: 30 } ]
+  @UI.selectionField: [ { position: 30 } ]  
+  Descricaolonga;
+  
+  @EndUserText.label: 'Valor'
+  @UI.identification: [ { position: 40 } ]
+  @UI.lineItem: [ { position: 40 } ]
+  Valor;
+  
+  @EndUserText.label: 'Criado em'
+  @UI.identification: [ { position: 50 } ]
+  @UI.lineItem: [ { position: 50 } ]
+  CreatedAt;
+
+  @EndUserText.label: 'Criado por'
+  @UI.identification: [ { position: 60 } ]
+  @UI.lineItem: [ { position: 60 } ]  
+  CreatedBy;
+  
+  @EndUserText.label: 'Alterado em'
+  @UI.identification: [ { position: 70 } ]
+  @UI.lineItem: [ { position: 70 } ]
+  LastChangedAt;
+  
+  @EndUserText.label: 'Alterado em'
+  @UI.identification: [ { position: 80 } ]
+  @UI.lineItem: [ { position: 80 } ]
+  LastChangedBy;
+}

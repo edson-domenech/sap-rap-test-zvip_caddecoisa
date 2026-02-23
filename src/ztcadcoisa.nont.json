@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "8 - SAP Object Node Type ZTCADCOISA",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZTCADCOISA",
+  "sapObjectType": "ZTCADCOISA",
+  "rootNode": true
+}

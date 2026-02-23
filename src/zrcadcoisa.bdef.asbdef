@@ -1,0 +1,46 @@
+managed implementation in class zbp_r_cadcoisa unique;
+strict ( 2 );
+with draft;
+
+define behavior for ZRCADCOISA alias CADCOISA
+persistent table ztcadcoisa
+draft table zrcadcoisa_d
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master ( global )
+{
+  field ( readonly )
+  Id,
+  CreatedAt,
+  CreatedBy,
+  LastChangedAt,
+  LastChangedBy,
+  LocalLastChangedAt;
+
+  field ( numbering : managed )
+  Id;
+
+  create;
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ztcadcoisa
+    {
+      Id                 = id;
+      Descricaocurta     = descricaocurta;
+      Descricaolonga     = descricaolonga;
+      Valor              = valor;
+      Moeda              = moeda;
+      CreatedAt          = created_at;
+      CreatedBy          = created_by;
+      LastChangedAt      = last_changed_at;
+      LastChangedBy      = last_changed_by;
+      LocalLastChangedAt = local_last_changed_at;
+    }
+}
